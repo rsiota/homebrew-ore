@@ -38,6 +38,14 @@ cask "ore" do
 
   binary "ore"
 
+  postflight do
+    if OS.mac?
+      system_command "/bin/chmod", args: ["u+w", "#{staged_path}/ore"]
+      system_command "/usr/bin/xattr", args: ["-d", "com.apple.quarantine", "#{staged_path}/ore"], must_succeed: false
+      system_command "/bin/chmod", args: ["a-w", "#{staged_path}/ore"]
+    end
+  end
+
   # No zap stanza required
 
 end
