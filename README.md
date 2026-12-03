@@ -6,6 +6,7 @@ archaeology TUI.
 ## Install
 
 ```sh
+brew trust rsiota/tap   # Homebrew 7+: trust the third-party tap
 brew install --cask rsiota/tap/ore
 ```
 
