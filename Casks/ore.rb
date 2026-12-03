@@ -4,12 +4,12 @@ cask "ore" do
 
   on_macos do
     on_intel do
-      sha256 "6b0d8b28b568a13e997c96e76e806e524ba8133e39be801ceb4d8b208f083397"
+      sha256 "4210148d4dedd3dd35080d1f10f0856b0180c56c984da2e83be8a3c0dd437eee"
       url "https://github.com/rsiota/ore/releases/download/v#{version}/ore_#{version}_darwin_x86_64.tar.gz"
       rename "ore_0.1.0_darwin_x86_64/ore", "ore"
     end
     on_arm do
-      sha256 "139da9f829ada73a0c8b483ab08389c12138788d33c62c2ce658ee637cb02ea9"
+      sha256 "b3f70e75b74e6a349d1753a0496b44e4e0a3f1bf2b980b9120cdd4af6921ab5f"
       url "https://github.com/rsiota/ore/releases/download/v#{version}/ore_#{version}_darwin_arm64.tar.gz"
       rename "ore_0.1.0_darwin_arm64/ore", "ore"
     end
@@ -17,12 +17,12 @@ cask "ore" do
 
   on_linux do
     on_intel do
-      sha256 "0a7c4f3d4aa45ee05822f85cc80c3f79549032c41237455205ebe2c98b653296"
+      sha256 "16a6b93d149985330c1418bf185da2a7c248ac692236737e38aafc9a79b2e547"
       url "https://github.com/rsiota/ore/releases/download/v#{version}/ore_#{version}_linux_x86_64.tar.gz"
       rename "ore_0.1.0_linux_x86_64/ore", "ore"
     end
     on_arm do
-      sha256 "c3a99f0eba5dcd0bf9680737f6d0e3c3acba912cda6c4bd1abc377607e4895c4"
+      sha256 "a3d6e63eb677efa82de36d5c2c0a6efac16ef6201bf18ded651b401ef1cdbfd3"
       url "https://github.com/rsiota/ore/releases/download/v#{version}/ore_#{version}_linux_arm64.tar.gz"
       rename "ore_0.1.0_linux_arm64/ore", "ore"
     end
